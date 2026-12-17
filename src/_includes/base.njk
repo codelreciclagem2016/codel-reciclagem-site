@@ -59,7 +59,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   },
   "areaServed": "Uberlândia",
   "openingHoursSpecification": [
-    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "07:20", "closes": "17:00" }
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "07:40", "closes": "17:00" }
   ],
   "sameAs": [{{ e.youtube | dump | safe }}]
 }
@@ -73,6 +73,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id={{ e.gtm }}" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+{#- Aviso temporário (src/_data/aviso.json): some sozinho na data "sairEm" -#}
+{%- if aviso.texto %}
+<div class="aviso-topo" id="aviso-topo" role="note"><div class="wrap">{{ aviso.texto }}</div></div>
+<script>if(Date.now()>=Date.parse("{{ aviso.sairEm }}"))document.getElementById("aviso-topo").remove();</script>
+{%- endif %}
 
 <header class="topo">
   <div class="faixa-info">

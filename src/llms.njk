@@ -1,0 +1,32 @@
+---
+permalink: /llms.txt
+eleventyExcludeFromCollections: true
+---
+{%- set e = empresa -%}
+# {{ e.nome }}
+
+> Empresa de Uberlândia (MG) especializada em coleta, descarte correto e reciclagem de resíduo eletrônico (lixo eletrônico), para pessoas e empresas.
+
+- Nome no Google: {{ e.nomeGoogle }}
+- Endereço: {{ e.endereco.rua }}, {{ e.endereco.bairro }}, {{ e.endereco.cidade }} - {{ e.endereco.uf }}, CEP {{ e.endereco.cep }}
+- Telefone e WhatsApp: {{ e.telefone }}
+- E-mail: {{ e.email }}
+- Horário de funcionamento: consulte {{ e.url }}/pontos-de-coleta/
+
+## Informações importantes
+
+- A coleta em empresas é feita em Uberlândia e tem custo, conforme orçamento.
+- Para pessoa física, a maioria dos itens pode ser entregue sem custo. TV e monitor de tubo, toner, cartuchos de tinta e mídias (CDs, DVDs, fitas) têm custo de destinação.
+- O MTR é emitido pela empresa que gera o resíduo, com orientação da Codel se precisar. A Codel emite o CDF (Certificado de Destinação Final).
+- A Codel compra sucata eletrônica somente de empresas (CNPJ), com nota fiscal.
+
+## Páginas principais
+
+- [Para empresas]({{ e.url }}/empresas/): coleta, documentação, destruição de dados e pedido de orçamento
+- [Onde descartar]({{ e.url }}/pontos-de-coleta/): sede, pontos de entrega parceiros e horário
+- [Dúvidas frequentes]({{ e.url }}/faqs/): o que a Codel recebe, custos, MTR e CDF
+- [Compramos sucata]({{ e.url }}/compradesucata/): compra de sucata eletrônica de empresas
+- [Usados]({{ e.url }}/vendadeusados/): computadores e peças usados com garantia
+- [Como funciona]({{ e.url }}/processo/): etapas do reuso e da reciclagem
+- [Logística reversa]({{ e.url }}/logistica-reversa/): homologações e parceiros
+- [Sobre a Codel]({{ e.url }}/sobre-nos/): quem somos

@@ -10,6 +10,7 @@ Não usa banco de dados e não tem ligação com o SisCodel.
 | Dados da empresa (telefone, endereço, horário, e-mails) | `src/_data/empresa.json` |
 | Números da faixa azul | `src/_data/numeros.json` |
 | Homologações (ABREE, Circulare, Green Eletron, Reciclus) | `src/_data/parceiros.json` |
+| Aviso temporário no topo (recesso etc.; some sozinho na data `sairEm`) | `src/_data/aviso.json` |
 | Pontos de coleta | `src/_data/pontos.json` |
 | Perguntas frequentes | `src/_data/faq.json` |
 | O que recebemos / não recebemos | `src/_data/materiais.json` |
